@@ -5,7 +5,7 @@
 }
 
 body{
-    background-color: purple;
+    background-color: white;
     font-family: sans-serif;
 }
 
@@ -59,3 +59,4 @@ background-color: grey;
 @media (min-width: 300) {
     
 }
+
